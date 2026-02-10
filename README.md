@@ -5,6 +5,12 @@
 
 | Client	| Project Name	| Date	| Report	| Type      |Language |
 |-----------|---------------|-------|-----------|-----------|---------|
+| [Mezo](https://www.mezo.org/)	|Mezo SafetyBuffer	|February 2026	|Private |	Smart Contract  | Solidity |
+| [Mezo](https://www.mezo.org/)	|Mezo Earn Smart Contracts	|January 2026	|[:page_facing_up:](PDFs/260130_Defense_by_Thesis-Mezo_Earn_Final_Audit_Report.pdf) |	Voting Escrow System  | Solidity |
+|[Threshold](https://threshold.network/)|	setRebateStaking	| December 2025	| [:page_facing_up:](PDFs/251212_Defense_by_Thesis-tLabs_setRebateStaking_Final_Audit_Report.pdf)	|  Smart Contracts | Solidity |
+|[Threshold](https://threshold.network/)|	WalletRegistry & EcdsaDkg	| November 2025	| [:page_facing_up:](PDFs/251105_Defense_by_Thesis-tLabs_Smart_Contracts_WalletRegistry&EcdsaDkg_Final_Audit_Report.pdf)	|  Smart Contracts | Solidity |
+|[Threshold](https://threshold.network/)|	NativeBTCDepositor	| October 2025	| [:page_facing_up:](PDFs/251031_Defense_by_Thesis-tLabs_NativeBTCDepositor_Smart_Contract_Final_Audit_Report.pdf)	|  Smart Contracts | Solidity |
+|[Threshold](https://threshold.network/)|	Beta Signer Allowlist & Bridge Fee Rebates	| September 2025	| [:page_facing_up:](/Users/bashir/Desktop/Thesis/repositories/Thesis-Defense-Security-Audit-Reports/PDFs/250925_Defense_by_Thesis-tLabs_Smart_Contracts_Final_Audit_Report.pdf)	|  Smart Contracts | Solidity |
 | [Midl Execution Layer](https://midl.xyz/)	|Midl Runes Indexation	|September 2025	|[:page_facing_up:](PDFs/250917_Defense_by_Thesis-Midl_Runes_Indexation_Final_Security_Audit_Report.pdf) |	BTC Indexer  | Rust |
 | [Best-in-Slot](https://bestinslot.xyz/)	|brc20-programmable-module	|September 2025	|[:page_facing_up:](PDFs/250912_Defense_by_Thesis-Best-in-Slot_brc20-programmable-module_Final_Security_Audit_Report.pdf) |	BTC Indexer & Smart Contracts  | Rust & Solidity|
 | [Mezo](https://www.mezo.org/)	|MezoBridge Smart Contract	|September 2025	|[:page_facing_up:](PDFs/250910_Defense_by_Thesis-MezoBridge_Smart_Contract_Final_Audit_Report.pdf) |	 Smart Contracts | Solidity|
